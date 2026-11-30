@@ -184,6 +184,9 @@ ATTACHMENTS = {
     "lec-2026-11-23": [
         ("slides-p-np (annotated)", "slides-p-np-ink.pdf"),
     ],
+    "lec-2026-11-30": [
+        ("slides-reduction", "slides-reduction.pdf"),
+    ],
     "hw1": [
         ("handout", "hw1-div.pdf"),
     ],
